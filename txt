@@ -1,0 +1,7 @@
+The main difference between the map() and forEach() is that the map() is returns a new array while the forEach() returns undefined.
+
+In order to reduce an array into a single value, we use the reduce().
+
+The filter() method returns an array with the conditioned element.
+
+Map modifies the original array.
